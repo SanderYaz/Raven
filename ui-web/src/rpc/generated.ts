@@ -6818,6 +6818,7 @@ export interface SkillsManageResult {
 }
 export interface SubagentInterruptParams {
   subagent_id: string;
+  session_key: string;
 }
 export interface SubagentInterruptResult {
   found: boolean;
